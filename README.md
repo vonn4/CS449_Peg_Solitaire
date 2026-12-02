@@ -22,17 +22,30 @@ Peg Solitaire desktop application developed in Python with PySide6 for UMKC CS 4
 - 32 passing automated tests, including Sprint 2 regression coverage and Sprint 3 session/recording tests.
 - [Narrated Sprint 3 demonstration video (YouTube)](https://youtu.be/laay4tXuhQM).
 
+### Sprint 4
+
+- [Victor Olatunji — CS449 Sprint 4 Submission (Google Docs)](https://docs.google.com/document/d/1axOogMs_AvcbsHoHjKzNoCBgvEcwCmk1eKicFsxgbRc/edit)
+- [Sprint 4 implementation branch](https://github.com/vonn4/CS449_Peg_Solitaire/tree/sprint4-record-replay).
+- Demonstrates recording and replay for manual play without randomization, manual play with randomization, and automated play. Each replay uses the saved JSON recording and reproduces the recorded starting board, actions, randomization outcomes, and final board.
+- Three targeted Sprint 4 round-trip tests passed for the manual no-randomization, manual randomized, and automated recording scenarios.
+- [Sprint 4 demonstration video (YouTube)](https://youtu.be/HRVsyiDcNk8).
+
 ## Run Sprint 3
 
-```powershell
-python -m pip install -r requirements.txt
-python -m solitaire.sprint3_gui
-```
+    python -m pip install -r requirements.txt
+    python -m solitaire.sprint3_gui
 
 Run the full automated test suite:
 
-```powershell
-python -m unittest discover -s tests -v
-```
+    python -m unittest discover -s tests -v
 
-**Note:** The Sprint 3 application and tests are on the `sprint3` branch. Check out that branch before running these commands. The recording feature saves and loads JSON files through the GUI.
+**Note:** The Sprint 3 application and tests are on the sprint3 branch. Check out that branch before running these commands. The recording feature saves and loads JSON files through the GUI.
+
+## Run Sprint 4
+
+Check out the sprint4-record-replay branch, then install dependencies and launch the application:
+
+    python -m pip install -r requirements.txt
+    python -m solitaire.sprint3_gui
+
+The application module retains the sprint3_gui name; the Sprint 4 recording and replay changes are on the Sprint 4 branch. Run the test suite with python -m unittest discover -s tests -v.
